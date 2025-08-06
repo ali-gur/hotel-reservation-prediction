@@ -1,0 +1,7 @@
+venv/
+mlruns/
+logs/
+MLOPS_PROJECT_1.egg-info/
+cred.json
+start.sh
+logs/
